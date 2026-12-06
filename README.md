@@ -15,7 +15,7 @@ selection does not need a frame of its own:
 - **Dired**: the Dired buffer replaces the window of the application that
   asked for files, with the list of selected files below it.  Mark with `m`,
   confirm with `C-c C-c` (the file at point if nothing is marked), cancel
-  with `C-c C-k`, toggle filters with `C-f`, pause with `C-c C-s`.  These keys
+  with `C-c C-k`, toggle filters with `C-c C-f`, pause with `C-c C-s`.  These keys
   only apply to the buffers of the selection; `C-g` stays `keyboard-quit`.
 
 When the selection ends the previously selected frame and window are
